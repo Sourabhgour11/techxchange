@@ -1,0 +1,1056 @@
+{
+	"info": {
+		"_postman_id": "c7b5a1f2-4b08-4a86-90da-b9db055272db",
+		"name": "B2B_API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "30639408"
+	},
+	"item": [
+		{
+			"name": "get_content",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_content",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_content"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_notification",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_notification?user_id=10",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_notification"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_notification_count",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_notification_count?user_id=10",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_notification_count"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_category",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_category?user_id=10",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_category"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_brand",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_brand?user_id=10&category_id=1",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_brand"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						},
+						{
+							"key": "category_id",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_home_page_api",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_home_page_api?user_id=10",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_home_page_api"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_my_product",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_my_product?user_id=10",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_my_product"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_all_product",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_all_product?user_id=10",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_all_product"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_product_details_user",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_product_details_user?user_id=10&product_id=1",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_product_details_user"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						},
+						{
+							"key": "product_id",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_product_category_wise",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_product_category_wise?user_id=10&category_id=1",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_product_category_wise"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						},
+						{
+							"key": "category_id",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_userside_subscriptions",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_userside_subscriptions",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_userside_subscriptions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_my_subscription",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_my_subscription?user_id=10",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_my_subscription"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "purchase_subscription",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "plan_name",
+							"value": "Plan A",
+							"type": "text"
+						},
+						{
+							"key": "type",
+							"value": "Free",
+							"description": "Free,Paid",
+							"type": "text"
+						},
+						{
+							"key": "days",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "amount",
+							"value": "89",
+							"type": "text"
+						},
+						{
+							"key": "payment_status",
+							"value": "1",
+							"description": " 1 for cash , 2 for online",
+							"type": "text"
+						},
+						{
+							"key": "payment_type",
+							"value": "2",
+							"description": "0 for pending , 1 for completed ",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/purchase_subscription",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"purchase_subscription"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "like_unlike_product",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "product_id",
+							"value": "1",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/like_unlike_product",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"like_unlike_product"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add_product",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "images_product_0[0]",
+							"type": "file",
+							"src": [
+								"/C:/Users/jayan/Downloads/placeholder.png",
+								"/C:/Users/jayan/Downloads/placeholderVillage.png"
+							]
+						},
+						{
+							"key": "products",
+							"value": "[{\"product_name\": \"Product 1\",\"category_id\": 2,\"brand_id\": 3,\"specification\": \"Spec 1\", \"product_description\": \"Desc 1\",\"price\": 150,\"quantity\": 10, \"user_id\": 1\n   }, {\"product_name\": \"Product 2\", \"category_id\": 4,\"brand_id\": 5,\"specification\": \"Spec 2\", \"product_description\": \"Desc 2\",\"price\": 250,\"quantity\": 5, \"user_id\": 1 }]",
+							"type": "text"
+						},
+						{
+							"key": "images_product_1[1]",
+							"type": "file",
+							"src": "/C:/Users/jayan/Downloads/placeholder.png"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/add_product",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"add_product"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete_single_notification",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "notification_message_id",
+							"value": "443",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/delete_single_notification",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"delete_single_notification"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete_all_notification",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "notification_message_id",
+							"value": "443",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/delete_all_notification",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"delete_all_notification"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "sign_up",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "owner_name",
+							"value": "Koohir",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "jtichouhann@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "business_name",
+							"value": "Koohir Business",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": " indore M.P.",
+							"type": "text"
+						},
+						{
+							"key": "business_location",
+							"value": "Bhopal",
+							"type": "text"
+						},
+						{
+							"key": "business_type",
+							"value": "1,3",
+							"description": "1 for IMPORTERS, 2 for TRADERS, 3 for RETAILERS",
+							"type": "text"
+						},
+						{
+							"key": "category_ids",
+							"value": "1,2 ",
+							"type": "text"
+						},
+						{
+							"key": "mobile",
+							"value": "897309870",
+							"type": "text"
+						},
+						{
+							"key": "device_type",
+							"value": "ios",
+							"type": "text"
+						},
+						{
+							"key": "player_id",
+							"value": "123456",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "123456 ",
+							"type": "text"
+						},
+						{
+							"key": "phone_code",
+							"value": " 91",
+							"type": "text"
+						},
+						{
+							"key": "latitude",
+							"value": "22.9780",
+							"type": "text"
+						},
+						{
+							"key": "longitude",
+							"value": "74.9867",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/sign_up",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"sign_up"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "edit_profile",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "owner_name",
+							"value": "Jayanti Rajput",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "Jayanti@mailinator.com",
+							"type": "text"
+						},
+						{
+							"key": "business_name",
+							"value": "Jayanti Business",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": " indore M.P.",
+							"type": "text"
+						},
+						{
+							"key": "business_location",
+							"value": "Bhopal",
+							"type": "text"
+						},
+						{
+							"key": "business_type",
+							"value": "1",
+							"description": "1 for IMPORTERS, 2 for TRADERS, 3 for RETAILERS",
+							"type": "text"
+						},
+						{
+							"key": "category_ids",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "mobile",
+							"value": "897009870",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "123456 ",
+							"type": "text"
+						},
+						{
+							"key": "phone_code",
+							"value": " 91",
+							"type": "text"
+						},
+						{
+							"key": "latitude",
+							"value": "22.9780",
+							"type": "text"
+						},
+						{
+							"key": "longitude",
+							"value": "74.9867",
+							"type": "text"
+						},
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/www/Pictures/nfsmw000.tga"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/edit_profile",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"edit_profile"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "resendOtp",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/resend_otp",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"resend_otp"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "otp_verify",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "graphql",
+					"graphql": {
+						"query": "",
+						"variables": ""
+					}
+				},
+				"url": {
+					"raw": "{{API_URL}}/otp_verify",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"otp_verify"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "email",
+							"value": "jtichouhan@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "123456 ",
+							"type": "text"
+						},
+						{
+							"key": "player_id",
+							"value": "123456",
+							"type": "text"
+						},
+						{
+							"key": "device_type",
+							"value": "ios",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/login",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change_password",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "old_password",
+							"value": "1234567",
+							"type": "text"
+						},
+						{
+							"key": "new_password",
+							"value": "123456",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/change_password",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"change_password"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "forgot_password",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "email",
+							"value": "jtichouhan@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "phone_code",
+							"value": "91",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/forgot_password",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"forgot_password"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "forgot_password_resend_otp",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/forgot_password_resend_otp",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"forgot_password_resend_otp"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "forgot_password_otp_verify",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "otp",
+							"value": "649654",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/forgot_password_otp_verify",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"forgot_password_otp_verify"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create_new_forgot_password",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "1234567",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/create_new_forgot_password",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"create_new_forgot_password"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "contact_us",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "name",
+							"value": "Jayanti Rajput",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "jayanti@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "message",
+							"value": "hello admin how are you",
+							"type": "text"
+						},
+						{
+							"key": "user_type",
+							"value": "1",
+							"description": " 1=student,1=teacher \t",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/contact_us",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"contact_us"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete_account",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "user_id",
+							"value": "9",
+							"type": "text"
+						},
+						{
+							"key": "reason",
+							"value": "hello admin how are you",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{API_URL}}/delete_account",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"delete_account"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_userside_subscriptions",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{API_URL}}/get_userside_subscriptions",
+					"host": [
+						"{{API_URL}}"
+					],
+					"path": [
+						"get_userside_subscriptions"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiJqdGljaG91aGFuQGdtYWlsLmNvbSIsImlhdCI6MTc1NzkzMTQ3OCwiZXhwIjoxNzU4MDE3ODc4fQ.YmMoJx8XFDw9bKe-RHXrufjDpeXbTH9PIwKKgjoWsvk",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "API_URL",
+			"value": ""
+		}
+	]
+}

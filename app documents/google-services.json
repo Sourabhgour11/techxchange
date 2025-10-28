@@ -1,0 +1,36 @@
+{
+  "project_info": {
+    "project_number": "190135280402",
+    "project_id": "techxchange-e74c9",
+    "storage_bucket": "techxchange-e74c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190135280402:android:f3f8f91f7ea2ce1b05c9cb",
+        "android_client_info": {
+          "package_name": "com.techxchange.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8oSZntZJgzHcL8J_JKoPbYOLm7aA-KPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
+
+Firebase Key
+{
+BDsWGyIF7omaGprWi2FckWzQ5SvVhjMK0pQpsEgKrVTurcgmTDSKE4AG6XjheThVFLRisR_g-4Ur_SbEnwOt-ho
+
+}
